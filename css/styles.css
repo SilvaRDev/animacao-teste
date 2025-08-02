@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+  --bg-color: #161616;
+  --container-bg-color: #1E0059;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter";
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-color);
+}
+
+.container {
+  background-color: purple;
+  border-radius: 25px 25px 0 0;
+  width: 50vw;
+  height: 25vh;
+  padding: 10px 30px;
+  color: white;
+  font-weight: 300;
+  display: block;
+}
+
+.header-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-container h1{
+  font-weight: 400;
+}
+
+.header-container #arrow {
+  cursor: pointer;
+  transition: .5s;
+}
+
+.header-container #arrow:hover {
+  opacity: .7;
+}
+
+.container p {
+  margin-top: 10px;
+  line-height: 20px;
+}
+
+button {
+  border-radius: 25px;
+  display: none;
+  width: 200px;
+  height: 35px;
+  text-transform: uppercase;
+  border: none;
+  background-color: purple;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .5s;
+}
+
+button:hover {
+  opacity: .7;
+}
